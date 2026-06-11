@@ -1,0 +1,22 @@
+
+> sari-sari-store@0.1.0 dev
+> vite --host 127.0.0.1
+
+
+  [32m[1mVITE[22m v5.4.21[39m  [2mready in [0m[1m757[22m[2m[0m ms[22m
+
+  [32m➜[39m  [1mLocal[22m:   [36mhttp://127.0.0.1:[1m5173[22m/[39m
+[2m3:10:58 PM[22m [36m[1m[vite][22m[39m changed tsconfig file detected: C:\Users\User\Documents\store\tsconfig.json - Clearing cache and forcing full-reload to ensure TypeScript is compiled with updated config values.
+[2m3:19:29 PM[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:19:30 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m3:21:52 PM[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:21:52 PM[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:21:52 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m3:21:59 PM[22m [36m[1m[vite][22m[39m [32m.env changed, restarting server...[39m
+[2m3:21:59 PM[22m [36m[1m[vite][22m[39m server restarted.
+[2m3:43:41 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css, /src/features/sync/SyncStatus.tsx[22m
+[2m3:43:41 PM[22m [36m[1m[vite][22m[39m [32mpage reload [39m[2msrc/lib/data/sampleDataService.ts[22m
+[2m3:44:04 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css, /src/features/sync/SyncStatus.tsx[22m
+[2m3:44:57 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/features/auth/LoginPage.tsx, /src/styles.css[22m
+[2m3:47:24 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/App.tsx, /src/styles.css[22m
+[2m3:48:40 PM[22m [36m[1m[vite][22m[39m [32mhmr update [39m[2m/src/styles.css, /src/features/sync/SyncStatus.tsx, /src/App.tsx[22m
